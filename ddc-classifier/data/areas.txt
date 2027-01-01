@@ -1,0 +1,233 @@
+# Table 2 notation | names; other names | adjectives used in inverted headings (Art, Indic)
+4|Europe|European
+5|Asia|Asian;Oriental
+6|Africa|African
+7|North America|
+8|South America;Latin America|Latin American;South American
+37|Rome|Roman
+41|Great Britain;United Kingdom|British
+411|Scotland|Scottish
+415|Ireland|Irish
+416|Northern Ireland|
+42|England|English
+421|London|
+429|Wales|Welsh
+43|Germany|German
+43155|Berlin|
+436|Austria|Austrian
+4371|Czech Republic;Czechoslovakia|Czech
+438|Poland|Polish
+439|Hungary|Hungarian
+44|France|French
+44361|Paris|
+45|Italy|Italian
+45632|Rome (Italy)|
+46|Spain|Spanish
+469|Portugal|Portuguese
+47|Russia;Russia (Federation);Soviet Union|Russian
+477|Ukraine|Ukrainian
+48|Scandinavia|Scandinavian
+481|Norway|Norwegian
+485|Sweden|Swedish
+489|Denmark|Danish
+4897|Finland|Finnish
+4912|Iceland|Icelandic
+492|Netherlands|Dutch
+493|Belgium|Belgian
+494|Switzerland|Swiss
+495|Greece|Greek
+4971|Serbia|Serbian
+4972|Croatia|Croatian
+498|Romania|Romanian
+499|Bulgaria|Bulgarian
+51|China|Chinese
+51249|Taiwan|Taiwanese
+5125|Hong Kong|
+515|Tibet;Tibet Autonomous Region|Tibetan
+517|Mongolia|Mongolian
+519|Korea|Korean
+5193|Korea (North);North Korea|
+5195|Korea (South);South Korea|
+52|Japan|Japanese
+53|Arabian Peninsula|Arab
+538|Saudi Arabia|
+54|India;South Asia|Indic;Indian
+5412|Bihar|
+5413|Orissa;Odisha|
+5414|West Bengal;Bengal|
+54147|Calcutta;Kolkata|
+54162|Assam|
+542|Uttar Pradesh|
+543|Madhya Pradesh|
+544|Rajasthan|
+5456|Delhi;New Delhi|
+546|Jammu and Kashmir;Kashmir|
+5475|Gujarat|
+5479|Maharashtra|
+54792|Bombay;Mumbai|
+548|India, South|
+5482|Tamil Nadu;Madras|
+5483|Kerala|
+5484|Andhra Pradesh;Hyderabad|
+5487|Karnataka;Mysore|
+5491|Pakistan|Pakistani
+5492|Bangladesh|Bangladeshi
+5493|Sri Lanka;Ceylon|Sri Lankan
+5496|Nepal|Nepali
+55|Iran;Persia|Iranian;Persian
+56|Middle East|Middle Eastern
+561|Turkey|Turkish
+567|Iraq|Iraqi
+5691|Syria|Syrian
+5692|Lebanon|Lebanese
+5694|Israel;Palestine;Jerusalem|Israeli;Palestinian
+5695|Jordan|
+581|Afghanistan|Afghan
+59|Southeast Asia|Southeast Asian
+591|Burma;Myanmar|Burmese
+593|Thailand|Thai
+595|Malaysia|Malaysian
+5957|Singapore|
+596|Cambodia|Cambodian
+597|Vietnam|Vietnamese
+598|Indonesia|Indonesian
+599|Philippines|Philippine
+611|Tunisia|
+612|Libya|
+62|Egypt|Egyptian
+624|Sudan|
+63|Ethiopia|Ethiopian
+64|Morocco|Moroccan
+65|Algeria|Algerian
+66|Africa, West|West African
+663|Senegal|
+667|Ghana|Ghanaian
+669|Nigeria|Nigerian
+67|Africa, Sub-Saharan|
+6751|Congo (Democratic Republic)|
+67571|Rwanda|
+676|Africa, East|
+6761|Uganda|
+6762|Kenya|Kenyan
+678|Tanzania|
+68|South Africa;Africa, Southern|South African
+6891|Zimbabwe|
+6894|Zambia|
+71|Canada|Canadian
+711|British Columbia|
+713|Ontario|
+714|Quebec;Québec|
+72|Mexico|Mexican
+728|Central America|
+729|West Indies;Caribbean Area|Caribbean
+7291|Cuba|Cuban
+7292|Jamaica|Jamaican
+7294|Haiti|Haitian
+73|United States;U.S.;USA|American
+74|New England|
+741|Maine|
+742|New Hampshire;N.H.|
+743|Vermont;Vt.|
+744|Massachusetts;Mass.|
+74461|Boston|
+745|Rhode Island;R.I.|
+746|Connecticut;Conn.|
+747|New York (State);N.Y.|
+7471|New York;New York (N.Y.);New York City|
+748|Pennsylvania;Pa.|
+749|New Jersey;N.J.|
+75|Southern States|
+751|Delaware;Del.|
+752|Maryland;Md.|
+753|Washington (D.C.);D.C.|
+754|West Virginia;W. Va.|
+755|Virginia;Va.|
+756|North Carolina;N.C.|
+757|South Carolina;S.C.|
+758|Georgia;Ga.|
+759|Florida;Fla.|
+761|Alabama;Ala.|
+762|Mississippi;Miss.|
+763|Louisiana;La.|
+764|Texas;Tex.|
+766|Oklahoma;Okla.|
+767|Arkansas;Ark.|
+768|Tennessee;Tenn.|
+769|Kentucky;Ky.|
+77|Middle West|
+771|Ohio|
+772|Indiana;Ind.|
+773|Illinois;Ill.|
+77311|Chicago|
+774|Michigan;Mich.|
+775|Wisconsin;Wis.|
+776|Minnesota;Minn.|
+777|Iowa|
+778|Missouri;Mo.|
+78|West (U.S.)|
+781|Kansas;Kan.|
+782|Nebraska;Neb.|
+783|South Dakota;S.D.|
+784|North Dakota;N.D.|
+786|Montana;Mont.|
+787|Wyoming;Wyo.|
+788|Colorado;Colo.|
+789|New Mexico;N.M.|
+791|Arizona;Ariz.|
+792|Utah|
+793|Nevada;Nev.|
+794|California;Calif.|
+79461|San Francisco|
+79494|Los Angeles|
+795|Oregon;Or.|
+796|Idaho|
+797|Washington (State);Wash.|
+798|Alaska|
+81|Brazil|Brazilian
+82|Argentina|Argentine
+83|Chile|Chilean
+84|Bolivia|Bolivian
+85|Peru|Peruvian
+861|Colombia|Colombian
+866|Ecuador|
+87|Venezuela|Venezuelan
+892|Paraguay|
+895|Uruguay|
+93|New Zealand|New Zealand
+94|Australia|Australian
+943|Queensland|
+944|New South Wales;N.S.W.|
+945|Victoria|
+969|Hawaii|Hawaiian
+989|Antarctica|
+11|Arctic regions;Polar regions|
+13|Tropics|
+163|Atlantic Ocean|
+164|Pacific Ocean|
+1724|Developing countries|
+1734|Rural areas|
+1732|Urban areas|
+17671|Islamic countries|Islamic
+174927|Arab countries|
+1821|Western countries|
+1822|Mediterranean Region|
+35|Babylonia;Assyria;Mesopotamia|
+47|Former Soviet republics|
+47|Europe, Eastern|East European
+7|America|
+7123|Alberta|
+7124|Saskatchewan|
+7127|Manitoba|
+715|New Brunswick|
+716|Nova Scotia|
+718|Newfoundland and Labrador|
+719|Canada, Northern|
+74|Northeastern States|
+75|South Atlantic States|
+79|Pacific States|
+941|Western Australia|
+9423|South Australia|
+946|Tasmania|
+9429|Northern Territory|
+9|Oceania|
+95|New Guinea;Papua New Guinea|

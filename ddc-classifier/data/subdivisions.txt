@@ -1,0 +1,25 @@
+# Table 1 notation | LCSH subdivisions.  Order = preference when a heading has several
+# (only one standard subdivision is normally added).
+092|Biography;Biographies;Interviews;Correspondence;Diaries
+0285|Data processing;Computer programs;Computer simulation;Computer-assisted instruction
+028|Technique;Equipment and supplies
+071|Study and teaching;Study and teaching (Higher);Study and teaching (Secondary);Study and teaching (Elementary);Curricula
+072|Research;Methodology
+076|Examinations, questions, etc.;Examinations;Problems, exercises, etc.;Study guides
+074|Exhibitions;Museums
+075|Collectors and collecting
+068|Management;Administration
+01|Philosophy
+014|Terminology
+0151|Mathematics;Mathematical models
+019|Psychological aspects;Psychology
+023|Vocational guidance
+09|History;History and criticism
+025|Directories
+021|Statistics
+0218|Standards
+0222|Pictorial works
+0207|Humor
+03|Dictionaries;Encyclopedias
+06|Societies, etc.
+05|Periodicals

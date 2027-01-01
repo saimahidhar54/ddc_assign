@@ -1,0 +1,65 @@
+# Biography: person is classed with the field they worked in.
+# number digits before -092 (HISTORY = country history, LIT1/2/3 = literature form, LIT = literature)
+HISTORY|Presidents;Prime ministers;Statesmen;Politicians;Revolutionaries;Kings and rulers;Queens;Emperors;Heads of state;Cabinet officers;Legislators;Generals;Nationalists
+LIT|Authors;Women authors
+LIT3|Novelists
+LIT1|Poets
+LIT2|Dramatists
+070|Journalists
+1|Philosophers
+150|Psychologists
+20|Religious leaders
+2945|Hindu saints;Gurus
+270|Christian saints
+3034|Social reformers
+30542|Feminists;Suffragists
+323|Civil rights workers;Human rights workers;Political activists
+330|Economists
+3321|Bankers
+340|Lawyers;Judges
+355|Soldiers
+3632|Police
+36415|Criminals
+37|Educators
+3711|Teachers
+41|Linguists
+5|Scientists;Women scientists
+51|Mathematicians
+52|Astronomers
+530|Physicists;Women physicists
+54|Chemists
+57|Biologists
+58|Botanists
+59|Zoologists
+61|Physicians;Women physicians
+61073|Nurses
+617|Surgeons
+6200|Engineers
+6294|Astronauts
+62913|Air pilots
+63|Farmers
+6415|Cooks
+33804|Businesspeople;Businessmen;Businesswomen;Entrepreneurs;Industrialists;Capitalists and financiers
+7|Artists
+72|Architects
+730|Sculptors
+7415|Cartoonists
+74692|Fashion designers
+75|Painters
+77|Photographers
+78|Musicians;Composers;Conductors (Music)
+78242|Singers
+78166|Rock musicians
+78165|Jazz musicians
+79143028|Motion picture actors and actresses;Actors;Actresses
+791430233|Motion picture producers and directors
+7927|Comedians
+7928|Dancers
+796|Athletes
+796323|Basketball players
+796332|Football players
+796334|Soccer players
+796342|Tennis players
+796357|Baseball players
+796358|Cricket players
+79683|Boxers (Sports)

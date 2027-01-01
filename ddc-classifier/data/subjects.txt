@@ -1,0 +1,1232 @@
+# DDC number | area rule | standard-subdivision base | LCSH headings separated by ;
+#
+# area rule   blank  = add Table 1 -09 + Table 2 area (default)
+#             378+   = area digits go straight after 378   (378.73)
+#             344+01 = area goes in the middle             (344.7301)
+#             -      = never add an area
+# std base    blank  = default zero rule (370 -> 370.9, 500 -> 509, 338 -> 338.09)
+#             digits = put the 0x after these digits instead (330 -> 330.09)
+#             -      = topic is only part of its number, so no subdivision is allowed
+# A heading may include subdivisions, e.g.  Internet--Social aspects
+# --- 000
+001||| Knowledge, Theory of (General); Learning and scholarship; Intellectual life
+001.4||| Research; Research--Methodology; Methodology
+001.42||| Qualitative research; Quantitative research
+001.942||| Unidentified flying objects; UFOs
+004||| Computer science; Computers; Electronic data processing; Information technology
+004.1||| Computer architecture
+004.16||| Microcomputers; Personal computers
+004.21||| System design; System analysis
+004.33||| Real-time data processing
+004.36||| Electronic data processing--Distributed processing; Distributed computing
+004.6||| Computer networks; Computer networks--Management
+004.62||| Computer network protocols; TCP/IP (Computer network protocol)
+004.65||| Computer network architectures
+004.678||| Internet; World Wide Web
+004.6782||| Cloud computing
+005.1||| Computer programming; Software engineering; Computer software--Development; Programming; Agile software development
+005.117||| Object-oriented programming (Computer science); Object-oriented programming
+005.12||| Software architecture; Computer software--Design
+005.13||| Programming languages (Electronic computers); Programming languages
+005.133||-| Python (Computer program language); Java (Computer program language); C (Computer program language); C++ (Computer program language); C# (Computer program language); Perl (Computer program language); Ruby (Computer program language); R (Computer program language); Go (Computer program language); Rust (Computer program language); Haskell (Computer program language); Scala (Computer program language)
+005.14||| Computer software--Testing; Debugging in computer science
+005.2762||-| JavaScript (Computer program language); PHP (Computer program language)
+005.276||| Internet programming; Web applications
+005.3||| Computer software; Application software
+005.43||| Operating systems (Computers)
+005.446||-| Microsoft Windows (Computer file); Linux; UNIX (Computer file); Android (Electronic resource)
+005.453||| Compilers (Computer programs)
+005.54||| Electronic spreadsheets; Microsoft Excel (Computer file)
+005.7||| Big data
+005.73||| Data structures (Computer science)
+005.74||| Databases; Database management; Database design; Data warehousing
+005.7565||-| SQL (Computer program language); Relational databases
+005.8||| Computer security; Computer networks--Security measures; Data protection; Hackers; Cyberterrorism
+005.824||| Data encryption (Computer science); Cryptography
+006.3||| Artificial intelligence; Expert systems (Computer science)
+006.31||| Machine learning; Deep learning (Machine learning)
+006.312||| Data mining
+006.32||| Neural networks (Computer science)
+006.35||| Natural language processing (Computer science); Computational intelligence
+006.37||| Computer vision
+006.4||| Pattern recognition systems
+006.6||| Computer graphics
+006.7||| Multimedia systems; Web sites--Design; Web site development
+011||| Bibliography
+020||| Library science; Information science; Libraries--Automation
+025||| Library administration
+025.04||| Information storage and retrieval systems; Information retrieval
+025.1||| Libraries--Administration
+025.3||| Cataloging; Metadata
+025.42||| Classification--Books
+025.431||| Classification, Dewey decimal
+027|027.0+|| Libraries
+027.4|027.4+|| Public libraries
+027.7|027.7+|| Academic libraries
+028.5||| Children--Books and reading
+028.9||| Books and reading
+030||| Encyclopedias and dictionaries
+031.02||| Curiosities and wonders; Handbooks, vade-mecums, etc.
+069||| Museums; Museum techniques
+070||070| Journalism; News media
+070.4||| Reporters and reporting; Journalism--Editing
+070.5||| Publishers and publishing; Book industries and trade
+# --- 100
+100||| Philosophy
+110||| Metaphysics
+111||| Ontology
+111.85||| Aesthetics
+115||| Time
+121||| Knowledge, Theory of; Epistemology
+121.68||| Hermeneutics; Meaning (Philosophy)
+123.5||| Free will and determinism
+126||| Self (Philosophy)
+128||| Philosophical anthropology; Human beings; Life
+128.2||| Philosophy of mind; Consciousness; Mind and body
+128.5||| Death
+133||| Occultism; Parapsychology
+133.1||| Ghosts
+133.43||| Witchcraft; Magic
+133.5||| Astrology
+133.6||| Palmistry
+135.3||| Dreams
+142.7||| Phenomenology
+142.78||| Existentialism
+144.3||| Pragmatism
+146.4||| Logical positivism; Analysis (Philosophy)
+149.97||| Postmodernism
+150||| Psychology
+150.195||| Psychoanalysis
+152.1||| Perception
+152.4||| Emotions
+152.46||| Fear; Anxiety
+152.47||| Anger
+153||| Cognition; Cognitive psychology; Intellect
+153.1||| Memory
+153.15||| Learning, Psychology of
+153.35||| Creative ability
+153.42||| Thought and thinking; Critical thinking
+153.8||| Motivation (Psychology); Decision making; Persuasion (Psychology)
+153.9||| Intelligence tests; Intelligence levels
+154.63||| Dream interpretation
+155||| Developmental psychology
+155.2||| Personality; Self; Individuality
+155.4||| Child psychology; Child development
+155.5||| Adolescent psychology
+155.9||| Environmental psychology
+155.9042||| Stress (Psychology)
+155.937||| Grief; Bereavement
+158||| Applied psychology
+158.1||| Self-actualization (Psychology); Success; Self-help techniques; Self-esteem; Happiness; Self-realization
+158.12||| Meditation
+158.2||| Interpersonal relations; Friendship; Interpersonal communication
+158.4||| Leadership--Psychological aspects
+158.7||| Psychology, Industrial; Work--Psychological aspects
+160||| Logic; Reasoning
+170||| Ethics
+172||| Political ethics
+174||| Professional ethics
+174.2||| Medical ethics; Bioethics
+174.4||| Business ethics
+179.3||| Animal welfare; Animal rights
+179.7||| Euthanasia; Suicide--Moral and ethical aspects
+180||| Philosophy, Ancient
+181.11||| Philosophy, Chinese; Philosophy, Confucian
+181.4||| Philosophy, Indic; Philosophy, Hindu
+181.45||| Yoga
+181.48||| Vedanta; Advaita
+184||| Plato
+185||| Aristotle
+188||| Stoics
+189||| Philosophy, Medieval
+190||| Philosophy, Modern
+191||-| Philosophy, American
+192||-| Philosophy, British; Philosophy, English
+193||-| Philosophy, German; Kant, Immanuel, 1724-1804; Nietzsche, Friedrich Wilhelm, 1844-1900
+194||-| Philosophy, French; Descartes, Rene, 1596-1650
+# --- 200
+200||20| Religion; Religions
+201.3||| Mythology
+201.65||| Religion and science
+204||| Spirituality
+204.4||| Spiritual life
+210||| Religion--Philosophy
+211||| God; Atheism; Secularism
+220||220| Bible
+221||| Bible. Old Testament
+225||| Bible. New Testament
+226||| Bible. Gospels
+230||| Christianity; Theology; Theology, Doctrinal
+232||| Jesus Christ
+235.3||| Angels
+241||| Christian ethics
+242||| Devotional literature
+248.4||| Christian life; Spiritual life--Christianity
+261||| Church and the world; Christianity and politics
+266||| Missions
+270||| Church history
+271||| Monasticism and religious orders
+280.4||| Protestantism
+282|282+|| Catholic Church
+292||| Mythology, Classical
+292.13||| Mythology, Greek; Mythology, Roman
+293.13||| Mythology, Norse
+294.3||| Buddhism; Gautama Buddha
+294.3923||| Tibetan Buddhism; Buddhism--China--Tibet
+294.3927||| Zen Buddhism
+294.4||| Jainism
+294.5||| Hinduism
+294.513||| Hindu mythology; Mythology, Hindu; Mythology, Indic
+294.5211||| Hindu gods; Gods, Hindu; Hindu goddesses
+294.5921||| Vedas; Vedic literature
+294.59218||| Upanishads
+294.5922||| Ramayana; Valmiki. Ramayana
+294.5923||| Mahabharata
+294.5924||| Bhagavadgita; Bhagavad Gita
+294.6||| Sikhism
+296||| Judaism; Jews--Religion
+297||| Islam
+297.122||| Qur'an; Koran
+297.4||| Sufism
+297.63||| Muhammad, Prophet, -632
+299.5||| Taoism; Confucianism
+# --- 300
+300||30| Social sciences
+301||| Sociology; Anthropology
+302||| Social psychology; Social interaction
+302.2||| Communication
+302.23||| Mass media; Mass media--Social aspects
+302.231||| Social media; Internet--Social aspects; Online social networks; Digital media
+302.2343||| Motion pictures--Social aspects
+302.3||| Social groups
+303.34||| Leadership
+303.4||| Social change
+303.48||| Social movements
+303.482||| Globalization; Intercultural communication; Acculturation
+303.483||| Technology--Social aspects; Technological innovations--Social aspects; Technology and civilization
+303.4834||| Computers--Social aspects; Computers and civilization; Information society; Information technology--Social aspects; Artificial intelligence--Social aspects
+303.49||| Forecasting; Twenty-first century--Forecasts
+303.6||| Violence; Social conflict; Nonviolence; Passive resistance
+303.625||| Terrorism
+304.2||| Human ecology; Human geography; Climatic changes--Social aspects
+304.6||| Population; Demography
+304.8|304.8+|| Emigration and immigration; Migration, Internal; Human beings--Migrations
+305||| Social groups; Equality
+305.23||| Children; Children--Social conditions
+305.235||| Teenagers; Youth; Adolescence
+305.26||| Older people; Aging--Social aspects; Aging
+305.3||| Sex role; Gender identity; Men; Masculinity
+305.4||| Women; Women's studies; Women--Social conditions; Women--History
+305.42||| Feminism; Women's rights; Women--Suffrage; Feminist theory
+305.5||| Social classes; Social stratification
+305.5122||| Caste
+305.5688||| Dalits
+305.8||305.80| Ethnology; Race relations; Racism; Ethnicity; Race; Minorities; Race discrimination
+305.896073|-|| African Americans; African Americans--Social conditions
+306||| Culture; Manners and customs; Popular culture; Ethnology--Methodology; Social institutions
+306.3||| Economics--Sociological aspects; Consumption (Economics)--Social aspects
+306.362||| Slavery; Slave trade
+306.44||| Sociolinguistics; Language and culture
+306.45||| Science--Social aspects
+306.461||| Social medicine; Medical anthropology
+306.483||| Sports--Social aspects
+306.7||| Sex; Sex customs
+306.76||| Homosexuality; Gays; Sexual minorities
+306.8||| Families; Family; Kinship
+306.81||| Marriage
+306.874||| Parent and child; Parenting--Social aspects; Motherhood
+306.89||| Divorce
+307||| Communities
+307.72||| Sociology, Rural; Rural development--Social aspects; Villages
+307.76||| Sociology, Urban; Cities and towns
+307.1416||| Urban renewal
+307.1216||| City planning--Social aspects
+310||| Statistics--Social aspects
+320||320| Political science; World politics
+320.01||| Political science--Philosophy
+320.1||| State, The; Sovereignty
+320.5||| Political ideologies; Right and left (Political science)
+320.51||| Liberalism
+320.52||| Conservatism
+320.53||| Socialism--Political aspects; Fascism; Totalitarianism
+320.54||| Nationalism
+320.557||| Islam and politics
+321.8||| Democracy
+322.1||| Church and state; Religion and politics; Religion and state
+322.4||| Political participation--Protest movements; Protest movements
+323||| Human rights; Civil rights
+323.1196073|-|| African Americans--Civil rights; Civil rights movements
+323.6||| Citizenship
+324||| Political participation
+324.2|324.2+|| Political parties
+324.7||| Political campaigns; Campaign management
+324.6||| Elections; Voting
+325||| Refugees--Political aspects
+325.3||| Imperialism; Colonies; Decolonization
+327||| International relations
+327.12||| Espionage; Intelligence service; Spies
+327.1747||| Nuclear nonproliferation; Nuclear disarmament
+327.172||| Peace
+327.2||| Diplomacy
+328|328+|| Legislative bodies; Legislation
+330||330| Economics
+330.01||| Economics--Philosophy
+330.0151||-| Economics, Mathematical
+330.015195||-| Econometrics
+330.1||| Economics--History--Theory
+330.122||| Capitalism
+330.9||-| Economic history
+331||| Labor; Working class; Labor economics
+331.1||| Labor market; Manpower policy
+331.12||| Labor supply
+331.13||| Unemployment
+331.2||| Wages
+331.4||| Women--Employment; Sex discrimination in employment
+331.31||| Child labor
+331.88||| Labor unions
+332||| Finance
+332.024||| Finance, Personal; Personal finance
+332.1||| Banks and banking
+332.11||| Banks and banking, Central; Central banks
+332.178||| Electronic funds transfers
+332.4||| Money
+332.41||| Inflation (Finance)
+332.45||| Foreign exchange
+332.46||| Monetary policy
+332.6||| Investments; Portfolio management; Investment analysis; Speculation
+332.63||| Securities
+332.6322||| Stocks
+332.642||| Stock exchanges; Stock market
+332.7||| Credit; Microfinance
+333||| Land use; Natural resources
+333.3||| Land tenure; Real property
+333.33||| Real estate business; Real estate investment
+333.7||| Environmental economics; Environmental protection--Economic aspects; Environmental policy; Conservation of natural resources; Sustainability; Environmentalism
+333.79||| Power resources; Energy policy; Energy consumption
+333.794||| Renewable energy sources
+333.91||| Water-supply; Water resources development
+333.95||| Biodiversity conservation; Biodiversity
+333.954||| Wildlife conservation
+335||| Socialism
+335.4||| Communism; Marxian economics; Socialism--Marx; Philosophy, Marxist
+336||| Finance, Public
+336.2||| Taxation
+336.34||| Debts, Public
+337||| International economic relations; Globalization--Economic aspects
+338||| Industries; Production (Economic theory)
+338.04||| Entrepreneurship
+338.064||| Technological innovations--Economic aspects
+338.1||| Agriculture--Economic aspects
+338.19||| Food supply; Food security
+338.4791||| Tourism
+338.5||| Microeconomics; Prices
+338.542||| Business cycles; Financial crises; Depressions
+338.6||| Industrial organization (Economic theory)
+338.642||| Small business--Economic aspects
+338.7||| Business enterprises; Corporations
+338.88||| International business enterprises
+338.9|338.9+|| Economic development; Economic policy
+338.927||| Sustainable development
+339||| Macroeconomics
+339.46||| Poverty--Economic aspects
+340|349+|340| Law
+340.1||| Jurisprudence; Law--Philosophy
+340.59||| Islamic law
+341||| International law
+341.23||| United Nations
+341.2422||| European Union
+342|342+|-| Constitutional law; Constitutions; Constitutional history
+342.06|342+06|-| Administrative law
+342.085|342+085|-| Civil rights--Law and legislation
+343.04|343+04|-| Taxation--Law and legislation
+343.07|343+07|-| Trade regulation
+344.01|344+01|-| Labor laws and legislation
+344.041|344+041|-| Medical laws and legislation
+344.046|344+046|-| Environmental law
+344.07|344+07|-| Educational law and legislation
+345|345+|-| Criminal law
+345.05|345+05|-| Criminal procedure
+345.07|345+07|-| Trials
+346.015|346+015|-| Domestic relations; Marriage law
+346.02|346+02|-| Contracts
+346.03|346+03|-| Torts
+346.04|346+04|-| Real property--Law; Property
+346.048|346+048|-| Intellectual property
+346.0482|346+0482|-| Copyright
+346.066|346+066|-| Corporation law
+346.07|346+07|-| Commercial law
+347.01|347+01|-| Courts
+347.05|347+05|-| Civil procedure
+347.06|347+06|-| Evidence (Law)
+351|351+|| Public administration; Civil service
+352.14|-|| Local government
+355||| Military art and science; War; Armed Forces
+355.02||| Strategy; Military policy
+355.0217||| Nuclear warfare
+355.0218||| Guerrilla warfare; Counterinsurgency
+355.033||| National security
+358.4||| Air forces
+359||| Naval art and science; Navies
+361||| Social problems; Social service--Methodology
+361.3||| Social service; Social workers--Practice
+361.7||| Charities; Nonprofit organizations; Non-governmental organizations
+362.1||| Medical care; Public health administration; Hospitals; Health services administration
+362.11||| Hospitals--Administration
+362.2||| Mental health services
+362.28||| Suicide
+362.29||| Drug abuse; Substance abuse
+362.292||| Alcoholism
+362.4||| People with disabilities; Disabilities
+362.5||| Poverty; Poor; Homelessness
+362.7||| Child welfare
+362.734||| Adoption
+362.76||| Child abuse
+362.83||| Women--Services for
+362.8292||| Family violence
+362.88||| Victims of crimes; Rape
+362.87||| Refugees
+363.2||| Police
+363.25||| Criminal investigation; Forensic sciences
+363.34||| Disasters; Emergency management
+363.7||| Environmental protection; Pollution
+363.73||| Water--Pollution
+363.739||| Air--Pollution
+363.73874||| Global warming; Climatic changes; Climate change mitigation
+363.728||| Refuse and refuse disposal; Recycling (Waste, etc.)
+364||| Criminology; Crime
+364.1||| Organized crime
+364.1323||| Corruption; Political corruption
+364.1523||| Murder; Serial murders; Serial murderers
+364.36||| Juvenile delinquency
+364.6||| Punishment; Corrections
+364.66||| Capital punishment
+365||| Prisons; Imprisonment; Prisoners
+368||| Insurance
+370||| Education
+370.1||| Education--Philosophy
+370.15||| Educational psychology
+370.711||| Teachers--Training of
+370.117||| Multicultural education; Education, Bilingual
+371.1||| Teachers
+371.102||| Teaching; Effective teaching; Classroom management
+371.2||| School management and organization; Educational leadership
+371.26||| Educational tests and measurements; Examinations
+371.3||| Lesson planning; Study skills
+371.33||| Educational technology; Computer-assisted instruction
+371.35||| Distance education
+371.4||| Educational counseling
+371.9||| Special education; Children with disabilities--Education
+371.95||| Gifted children--Education
+371.822||| Women--Education
+372||| Education, Elementary
+372.21||| Early childhood education; Education, Preschool; Kindergarten
+372.4||| Reading (Elementary); Reading
+372.7||| Mathematics--Study and teaching (Elementary); Arithmetic--Study and teaching (Elementary)
+373|373+|| Education, Secondary; High schools
+374||| Adult education
+375||| Curriculum planning; Education--Curricula
+378|378+|| Education, Higher; Universities and colleges
+379|379+|| Education and state
+380||| Commerce
+381||| Retail trade--Economic aspects; Consumer behavior--Social aspects
+382||| International trade; Free trade; Exports; Commerce--International
+384||| Telecommunication
+385||| Railroads
+387||| Shipping
+388||| Transportation
+390||| Costume--Social aspects
+391||| Clothing and dress; Costume; Fashion
+392.5||| Weddings
+393||| Funeral rites and ceremonies
+394.12||| Food habits; Food--Social aspects
+394.26||| Festivals; Holidays
+395||| Etiquette
+398||| Folklore
+398.2|398.209+|| Tales; Fairy tales; Legends; Folk literature
+398.9||| Proverbs
+# --- 400
+400||| Language and languages; Philology
+401||| Language and languages--Philosophy
+401.9||| Psycholinguistics
+401.93||| Language acquisition
+401.43||| Semantics
+410||| Linguistics
+411||| Writing; Alphabet
+414||| Phonetics; Grammar, Comparative and general--Phonology
+415||| Grammar, Comparative and general; Generative grammar
+418||| Applied linguistics
+418.02||| Translating and interpreting
+418.0071||-| Language and languages--Study and teaching; Second language acquisition
+428.0071||-| English language--Study and teaching--Foreign speakers
+# --- 500
+500||| Science; Natural history
+501||| Science--Philosophy
+507.2||| Science--Methodology; Science--Experiments
+508||| Nature
+510||| Mathematics
+511.3||| Logic, Symbolic and mathematical
+511.322||| Set theory
+511.5||| Graph theory
+511.6||| Combinatorial analysis
+512||| Algebra
+512.2||| Group theory
+512.5||| Algebras, Linear; Matrices
+512.7||| Number theory
+513||| Arithmetic
+514||| Topology
+515||| Calculus; Mathematical analysis
+515.35||| Differential equations
+515.353||| Differential equations, Partial
+515.7||| Functional analysis
+515.9||| Functions of complex variables
+516||| Geometry
+516.3||| Geometry, Analytic; Geometry, Algebraic
+516.36||| Geometry, Differential
+516.24||| Trigonometry
+518||| Numerical analysis; Algorithms
+519.2||| Probabilities; Stochastic processes
+519.3||| Game theory
+519.5||| Statistics; Mathematical statistics
+519.7||| Mathematical optimization; Linear programming
+520||| Astronomy
+523.01||| Astrophysics
+523.1||| Cosmology; Universe
+523.2||| Solar system
+523.3||| Moon
+523.4||| Planets
+523.8||| Stars
+523.8875||| Black holes (Astronomy)
+526||| Cartography; Surveying
+529||| Calendars; Time--Measurement
+530||530| Physics
+530.11||| Relativity (Physics); Space and time; Special relativity (Physics); General relativity (Physics)
+530.12||| Quantum theory; Quantum mechanics
+530.13||| Statistical mechanics
+530.143||| Quantum field theory
+530.15||| Mathematical physics
+530.41||| Solid state physics; Condensed matter
+531||| Mechanics
+531.14||| Gravitation
+531.6||| Force and energy
+532||| Fluid mechanics; Hydraulics
+534||| Sound
+535||| Optics; Light
+536||| Heat
+536.7||| Thermodynamics
+537||| Electricity; Electromagnetism
+538||| Magnetism
+539.7||| Nuclear physics
+539.72||| Particles (Nuclear physics)
+540||| Chemistry
+541||| Chemistry, Physical and theoretical
+543||| Chemistry, Analytic
+546||| Chemistry, Inorganic
+547||| Chemistry, Organic
+547.7||| Polymers
+548||| Crystallography
+549||| Mineralogy
+550||| Earth sciences; Geophysics
+551||| Geology; Physical geography
+551.21||| Volcanoes
+551.22||| Earthquakes
+551.41||| Geomorphology
+551.46||| Oceanography; Ocean
+551.48||| Hydrology
+551.5||| Meteorology; Weather
+551.6||| Climatology
+552||| Rocks; Petrology
+560||| Paleontology; Fossils
+567.9||| Dinosaurs
+570||| Biology; Life sciences
+571.6||| Cytology; Cells
+571.96||| Immunology--Biology
+572||| Biochemistry
+572.8||| Molecular biology; Molecular genetics
+572.86||| Genomics; DNA
+576.5||| Genetics; Heredity
+576.8||| Evolution (Biology); Evolution; Natural selection
+577||| Ecology
+577.34||| Rain forest ecology
+578.77||| Marine biology; Marine ecology
+579||| Microbiology
+579.2||| Viruses; Virology
+579.3||| Bacteriology; Bacteria
+580||| Botany; Plants
+581.63||| Medicinal plants--Botany
+582.16||| Trees
+590||| Zoology; Animals
+591.5||| Animal behavior
+595.7||| Insects; Entomology
+595.789||| Butterflies
+597||| Fishes
+597.96||| Snakes
+598||| Birds; Ornithology
+599||| Mammals
+599.5||| Whales; Dolphins
+599.67||| Elephants
+599.756||| Tiger
+599.8||| Primates
+599.9||| Physical anthropology
+599.93||| Human evolution
+# --- 600
+600||| Technology; Technological innovations
+608||| Inventions; Patents
+610||| Medicine; Medical sciences
+610.28||| Biomedical engineering
+610.73||| Nursing
+610.695||-| Physician and patient
+611||| Human anatomy
+612||| Human physiology; Human body; Physiology
+612.6||| Human reproduction
+612.67||| Longevity
+612.8||| Neurophysiology; Brain; Neurosciences; Nervous system
+613||| Health; Hygiene
+613.2||| Nutrition; Diet
+613.25||| Weight loss; Reducing diets
+613.262||| Vegetarianism--Health aspects
+613.7||| Physical fitness; Exercise
+613.7046||| Hatha yoga; Yoga, Hatha
+613.96||| Sex instruction
+614.4||| Epidemiology; Epidemics
+614.5||-| Pandemics
+614.592414||-| COVID-19 Pandemic, 2020-; COVID-19 (Disease)
+615||| Pharmacology; Drugs
+615.321||| Medicinal plants; Herbs--Therapeutic use
+615.5||| Alternative medicine; Therapeutics
+615.532||| Homeopathy
+615.538||| Medicine, Ayurvedic
+615.82||| Physical therapy
+615.892||| Acupuncture
+616||| Diseases; Internal medicine
+616.07||| Pathology; Diagnosis
+616.0754||| Diagnostic imaging
+616.079||| Immunology
+616.12||| Heart--Diseases; Cardiology; Cardiovascular system--Diseases
+616.462||| Diabetes
+616.8||| Neurology; Nervous system--Diseases
+616.831||| Alzheimer's disease
+616.85||| Neuroses
+616.852||-| Anxiety disorders; Post-traumatic stress disorder
+616.8527||| Depression, Mental
+616.85882||| Autism
+616.89||| Psychiatry; Mental illness; Psychology, Pathological; Clinical psychology
+616.8914||| Psychotherapy; Counseling
+616.89142||| Cognitive therapy
+616.898||| Schizophrenia
+616.9792||| AIDS (Disease)
+616.994||| Cancer; Oncology; Tumors
+617||| Surgery
+617.6||| Dentistry
+617.7||| Ophthalmology
+618||| Gynecology
+618.2||| Obstetrics; Pregnancy
+618.92||| Pediatrics
+620||6200| Engineering
+620.1||| Mechanics, Applied; Engineering mechanics
+620.11||| Materials; Materials science; Strength of materials
+620.5||| Nanotechnology
+621||| Mechanical engineering; Machinery
+621.3||| Electrical engineering
+621.31||| Electric power systems; Electric power production
+621.31244||| Photovoltaic power generation; Solar cells
+621.319||| Electric circuits
+621.3815||| Electronic circuits; Electronic circuit design
+621.381||| Electronics; Microelectronics
+621.38152||| Semiconductors; Transistors
+621.382||| Telecommunication systems; Signal processing
+621.3822||| Signal processing--Digital techniques
+621.384||| Radio; Wireless communication systems
+621.388||| Television
+621.39||| Computer engineering
+621.395||| Integrated circuits--Very large scale integration; Logic design; Digital electronics
+621.4||| Heat engineering
+621.43||| Internal combustion engines
+621.47||| Solar energy
+621.48||| Nuclear engineering; Nuclear energy
+621.56||| Refrigeration and refrigerating machinery
+621.9||| Tools; Machine-tools
+622||| Mining engineering
+623.4||| Weapons; Firearms
+624||| Civil engineering
+624.1||| Structural engineering; Structural analysis (Engineering)
+624.151||| Soil mechanics; Engineering geology
+624.2||| Bridges
+625.1||| Railroad engineering
+625.7||| Roads; Highway engineering
+627||| Hydraulic engineering
+628||| Sanitary engineering; Environmental engineering
+629.13||| Aeronautics; Aerospace engineering
+629.133||| Airplanes
+629.222||| Automobiles
+629.4||| Astronautics; Space flight; Outer space--Exploration
+629.8||| Automatic control
+629.892||| Robotics; Robots
+630||| Agriculture; Farms; Farm life
+631.4||| Soils; Soil science
+631.584||| Organic farming
+632||| Plant diseases
+633||| Field crops; Crops
+634||| Fruit-culture
+634.9||| Forests and forestry; Forest management
+635||| Gardening; Horticulture; Vegetable gardening
+636||| Livestock; Domestic animals; Animal culture
+636.089||| Veterinary medicine
+636.1||| Horses
+636.7||| Dogs
+636.752||| Hunting dogs
+636.8||| Cats
+637||| Dairying
+638.1||| Bee culture
+639.2||| Fisheries
+639.8||| Aquaculture
+640||| Home economics
+641||| Gastronomy
+641.3||| Food
+641.22||| Wine and wine making
+641.5|641.59+|| Cooking; Cookery; Cookbooks
+641.5636||| Vegetarian cooking; Vegetarian cookery
+641.815||| Baking
+641.8653||| Cake
+646.2||| Sewing
+646.4||| Dressmaking
+646.7||| Beauty, Personal; Grooming
+647.95|647.95+|| Restaurants
+649||| Child rearing; Parenting
+649.1||-| Infants--Care
+650||650| Business
+650.1||| Success in business; Career development
+650.14||| Job hunting; Employment interviewing; Resumes (Employment)
+651.7||| Business communication
+651.74||| Business writing
+657||| Accounting
+657.45||| Auditing
+658||| Management; Industrial management; Business planning
+658.02||| Small business; Small business--Management
+658.11||| New business enterprises
+658.15||| Business enterprises--Finance; Corporations--Finance
+658.3||| Personnel management
+658.314||| Employee motivation
+658.4||| Executives; Organizational effectiveness; Executive ability
+658.4012||| Strategic planning
+658.4022||| Teams in the workplace
+658.4038||| Knowledge management; Management information systems
+658.404||| Project management
+658.406||| Organizational change
+658.4063||| Technological innovations--Management; Creative ability in business
+658.408||| Social responsibility of business
+658.4092||| Leadership--Business; Executive coaching
+658.5||| Production management
+658.562||| Quality control; Total quality management
+658.7||| Business logistics; Materials management
+658.8||| Marketing; Marketing--Management
+658.81||| Sales management
+658.812||| Customer relations; Customer services
+658.827||| Branding (Marketing); Brand name products
+658.8342||| Consumer behavior
+658.83||| Marketing research
+658.85||| Selling
+658.87||| Retail trade
+658.872||| Internet marketing; Electronic commerce
+659.1||| Advertising
+659.2||| Public relations
+660||| Chemical engineering
+660.6||| Biotechnology; Genetic engineering
+664||| Food industry and trade; Food--Preservation
+665.5||| Petroleum engineering; Petroleum
+669||| Metallurgy
+670||| Manufacturing processes; Manufactures
+677||| Textile industry; Textile fabrics
+684.08||| Woodwork
+686.2||| Printing
+690||690| Building
+# --- 700
+700||| Arts
+701||| Art--Philosophy
+704.042||| Women artists
+708||| Art museums
+709|709+|709| Art; Art, Modern; Art--History
+709.02||-| Art, Medieval
+709.024||-| Art, Renaissance
+711||| City planning; Regional planning
+712||| Landscape architecture; Landscape gardening
+720||| Architecture
+722||| Architecture, Ancient
+724||| Architecture, Modern
+725||| Public buildings
+726||| Church architecture; Temples
+728||| Architecture, Domestic; Dwellings
+729||| Architectural design
+730||730| Sculpture
+736.982||| Origami
+738||| Pottery; Ceramics
+739.27||| Jewelry
+740||| Decorative arts
+741||| Drawing
+741.2||| Drawing--Technique
+741.5|741.5+|| Comic books, strips, etc.; Graphic novels; Caricatures and cartoons; Cartooning
+741.6||| Graphic arts; Graphic design; Commercial art
+741.67||| Posters
+745.5||| Handicraft
+745.4||| Design
+745.61||| Calligraphy
+745.92||| Flower arrangement
+746||| Textile crafts
+746.43||| Knitting; Crocheting
+746.46||| Quilting; Quilts
+747||| Interior decoration
+750||| Painting
+751||| Painting--Technique
+759|759+|| Painters--Works; Painting--History
+769.56||| Postage stamps; Stamp collecting
+770||| Photography
+771||| Photography--Equipment and supplies
+775||| Photography--Digital techniques
+780||| Music
+781||| Music theory
+781.65||| Jazz
+781.643||| Blues (Music)
+781.64||| Popular music
+781.66||| Rock music
+782.1||| Opera; Operas
+782.42||| Songs
+784.2||| Symphonies; Orchestral music
+786.2||| Piano
+787.87||| Guitar
+788||| Wind instruments
+790||790| Recreation; Amusements
+790.2||| Performing arts
+791||| Entertainers
+791.43||| Motion pictures; Film criticism; Cinematography
+791.4302||-| Motion pictures--Production and direction
+791.43023||-| Motion picture authorship
+791.44||| Radio broadcasting; Radio programs
+791.45||| Television broadcasting; Television programs
+791.3||| Circus
+792||| Theater
+792.028||| Acting
+792.6||| Musicals; Musical theater
+792.8||| Ballet; Dance--Performance
+793.3||| Dance; Folk dancing
+793.7||| Puzzles; Games
+793.73||| Crossword puzzles
+793.8||| Magic tricks; Conjuring
+794.1||| Chess
+794.8||| Video games; Computer games
+795.4||| Card games
+795.412||| Poker
+796||| Sports; Athletics
+796.08||-| Sports for women
+796.323||| Basketball
+796.325||| Volleyball
+796.332||| Football
+796.333||| Rugby football
+796.334||| Soccer
+796.342||| Tennis
+796.352||| Golf
+796.355||| Field hockey
+796.357||| Baseball
+796.358||| Cricket
+796.42||| Running; Track and field; Marathon running
+796.48||| Olympics
+796.5||| Outdoor recreation
+796.51||| Hiking; Walking
+796.522||| Mountaineering; Rock climbing
+796.54||| Camping
+796.6||| Cycling
+796.72||| Automobile racing
+796.8||| Martial arts; Wrestling
+796.83||| Boxing
+796.962||| Hockey
+797.21||| Swimming
+798.4||| Horse racing
+799.1||| Fishing
+799.2||| Hunting
+# --- 800
+800||| Literature
+801||| Literature--Philosophy
+801.95||| Criticism; Literary criticism
+808||| Authorship; Rhetoric
+808.02||| Authorship--Handbooks; Academic writing; Technical writing
+808.042||| English language--Rhetoric; English language--Composition and exercises; Report writing
+808.1||| Poetry--Authorship; Poetics
+808.3||| Fiction--Authorship; Fiction--Technique; Creative writing
+808.5||| Oratory
+808.51||| Public speaking
+808.543||| Storytelling
+809||| Literature--History and criticism; Literature, Modern--History and criticism; Literature, Comparative
+809.1||| Poetry--History and criticism
+809.2||| Drama--History and criticism
+809.3||| Fiction--History and criticism
+809.38762||| Science fiction--History and criticism
+809.38766||| Fantasy fiction--History and criticism
+809.3872||| Detective and mystery stories--History and criticism
+809.89282||| Children's literature--History and criticism
+822.33|-|-| Shakespeare, William, 1564-1616
+851.1|-|-| Dante Alighieri, 1265-1321
+832.6|-|-| Goethe, Johann Wolfgang von, 1749-1832
+883.01|-|-| Homer
+891.21|-|-| Kalidasa
+# --- 900
+900||| History--Study and teaching
+901||| History--Philosophy
+907.2||| Historiography; History--Methodology
+909||| World history; History; History, Modern
+909.07||-| Middle Ages; Civilization, Medieval; Crusades
+909.82||-| Twentieth century; History, Modern--20th century
+909.825||-| Cold War
+910||| Geography
+910.4||| Voyages and travels; Voyages around the world
+910.92||-| Explorers
+912||| Atlases; Maps
+920|920.0+|-| Biography
+929.1||| Genealogy
+929.4||| Names, Personal
+929.92||| Flags
+930||| History, Ancient; Civilization, Ancient
+930.1||| Archaeology; Antiquities
+940.21||-| Renaissance
+940.27||-| Napoleonic Wars, 1800-1815
+940.3||| World War, 1914-1918
+940.4||| World War, 1914-1918--Campaigns
+940.53||| World War, 1939-1945
+940.5311||| World War, 1939-1945--Causes
+940.5318||| Holocaust, Jewish (1939-1945)
+940.532||| World War, 1939-1945--Diplomatic history
+940.54||| World War, 1939-1945--Campaigns
+940.544||| World War, 1939-1945--Aerial operations
+940.545||| World War, 1939-1945--Naval operations
+940.548||-| World War, 1939-1945--Personal narratives
+951.9042||| Korean War, 1950-1953
+956.70442||| Persian Gulf War, 1991
+956.70443||| Iraq War, 2003-2011
+956.04||| Arab-Israeli conflict
+959.7043||| Vietnam War, 1961-1975; Vietnamese Conflict, 1961-1975
+970.00497||| Indians of North America
+# --- further common headings
+128.3||| Imagination (Philosophy)
+152.14||| Visual perception
+155.33||| Sex differences (Psychology)
+155.6||| Adulthood; Middle age
+155.67||| Aging--Psychological aspects
+158.24||| Man-woman relationships--Psychological aspects
+170.44||| Conduct of life
+242.8||| Prayers
+248.32||| Prayer
+248.3||| Praise of God; Worship
+251||| Preaching
+252||| Sermons, American; Sermons, English; Sermons
+264||| Liturgics
+270.092|-|-| Christian saints
+283|283+|| Church of England; Anglican Communion
+294.595||| Tantrism; Puranas
+303.38||| Public opinion
+303.6||| Conflict management
+304.28||| Nature--Effect of human beings on
+305.3||| Man-woman relationships
+305.31||| Men--Psychology
+305.892||| Jews; Sephardim
+305.906914||| Immigrants
+306.01||| Ethnophilosophy
+306.85||| Home
+307.74||| Suburban life; Suburbs
+320.12||| Geopolitics
+320.3||| Comparative government
+324.2||| Lobbying
+327.1273||| United States. Central Intelligence Agency
+331.11||| Human capital
+332.673||| Investments, Foreign
+333.72||| Environmental sciences--Social aspects
+333.78||| Parks; National parks and reserves; Wilderness areas; Recreation areas
+333.76||| Reclamation of land
+333.82||| Petroleum industry and trade
+338.17||| Produce trade
+338.37||| Fish trade
+341.4||| Extradition
+342.082|342+082|-| Emigration and immigration law; Citizenship--Law and legislation
+342.05|342+05|-| Election law
+343.0252|343+0252|-| Eminent domain
+343.0721|343+0721|-| Antitrust law
+344.02|344+02|-| Social security--Law and legislation
+344.0419|344+0419|-| Human reproductive technology--Law and legislation
+345.06|345+06|-| Evidence, Criminal
+346.018|346+018|-| Guardian and ward
+346.0434|346+0434|-| Landlord and tenant
+346.0438|346+0438|-| Conveyancing; Vendors and purchasers
+346.05|346+05|-| Inheritance and succession; Estate planning; Trusts and trustees; Wills
+346.078|346+078|-| Bankruptcy
+346.086|346+086|-| Insurance law
+346.0486|346+0486|-| Patent laws and legislation; Patent practice
+346.0488|346+0488|-| Trademarks--Law and legislation; Trademarks
+347.075|347+075|-| Trial practice
+347.072|347+072|-| Discovery (Law); Pre-trial procedure
+347.08|347+08|-| Appellate procedure
+353||| Administrative agencies
+361.6||| Public welfare; Social policy
+362.1969||| Patients
+362.6||| Older people--Care
+363.1||| Accidents; Safety education
+363.348||| Disaster relief
+363.8||| Famines
+364.133||| Smuggling
+364.163||| Fraud
+365.45||| Political prisoners
+368.4||| Social security; Unemployment insurance
+368.382||| Insurance, Health
+371.335||| Audio-visual education
+371.7||| School hygiene
+371.8||| Students; College students
+371.92||| Learning disabilities
+372.35||| Science--Study and teaching (Elementary)
+372.6||| Language arts (Elementary); Language arts
+372.41||| Readers; Readers (Primary)
+378.12||| College teachers
+378.1662||| ACT Assessment; SAT (Educational test)
+379.26||| Educational equalization; Segregation in education
+383||| Postal service
+383.145||| Zip codes
+387.2||| Ships
+389.6||| Standardization
+394.2646||| Halloween
+394.2663||| Christmas
+398.8||| Nursery rhymes
+407.1||-| Languages, Modern--Study and teaching
+411.7||| Paleography
+500.2||| Physical sciences
+508.2||| Seasons
+511.8||| Mathematical models
+513.26||| Fractions
+519.535||| Factor analysis; Multivariate analysis
+519.536||| Regression analysis
+520||| Constellations
+523.43||| Mars (Planet)
+525||| Earth (Planet)
+531.11||| Motion
+535.6||| Color; Colors
+541.37||| Electrochemistry
+541.39||| Chemical reactions
+551.447||| Caves
+551.483||| Rivers
+551.55||| Storms; Hurricanes; Tornadoes
+553.7||| Groundwater; Water
+553.8||| Precious stones; Gems
+560.9||| Paleoecology
+572.6||| Proteins
+572.7||| Enzymes
+577.63||| Freshwater ecology; Lakes--Ecology
+578.68||| Endangered species
+579.5||| Fungi; Mushrooms
+582.13||| Wild flowers
+592||| Invertebrates
+594||| Mollusks; Shells
+595.44||| Spiders
+595.796||| Ants
+597.3||| Sharks
+597.8||| Frogs; Amphibians
+597.92||| Turtles
+597.9||| Reptiles
+598.9||| Birds of prey; Owls; Eagles
+599.35||| Rodents
+599.65||| Deer
+599.773||| Wolves
+599.78||| Bears
+599.4||| Bats
+612.3||| Digestion
+612.8||| Senses and sensation; Sleep
+613.62||| Industrial hygiene
+613.69||| Survival
+613.71||| Exercise for women; Stretching exercises
+614||| Public health
+615.1||| Pharmacy
+615.8515||| Occupational therapy
+615.822||| Massage
+615.9||| Toxicology; Poisons
+616.025||| Emergency medicine; First aid in illness and injury
+616.0472||| Pain
+616.07548||| Magnetic resonance imaging
+616.0757||| Radiography, Medical
+616.08||| Medicine, Psychosomatic
+616.2||| Respiratory organs--Diseases
+616.238||| Asthma
+616.3||| Gastroenterology
+616.398||| Obesity
+616.5||| Dermatology; Skin--Diseases
+616.61||| Kidneys--Diseases; Nephrology
+616.7||| Musculoskeletal system--Diseases
+616.723||| Rheumatism; Rheumatology
+616.722||| Arthritis
+616.81||| Cerebrovascular disease
+616.8526||| Eating disorders
+616.86||| Substance abuse--Treatment
+616.9||| Communicable diseases; Infection
+616.97||| Allergy
+616.99449||| Breast--Cancer
+617.1||| Wounds and injuries; Sports injuries
+617.47||| Orthopedics
+617.51||| Otolaryngology
+617.8||| Deafness--Medical aspects
+617.96||| Anesthesiology; Anesthesia
+618.1||| Women--Health and hygiene--Diseases; Generative organs, Female--Diseases
+618.175||| Menopause
+618.178||| Infertility
+618.97||| Geriatrics
+613.04244||| Women--Health and hygiene
+620.106||| Fluid dynamics
+621.31042||| Electric machinery
+621.31924||| Electric wiring, Interior; Electric wiring
+621.3848||| Radar
+621.385||| Telephone
+621.38932||| Sound--Recording and reproducing
+621.366||| Lasers
+621.402||| Heat--Transmission
+621.6||| Pumping machinery
+621.8||| Machine design
+623.89||| Navigation
+623.82||| Naval architecture; Boatbuilding
+624.17||| Structural design
+624.1834||| Reinforced concrete construction
+625.8||| Pavements
+627.8||| Dams
+628.1||| Water--Purification; Water-supply engineering
+628.2||| Sewerage
+628.3||| Sewage--Purification
+628.9||| Fire prevention; Fire extinction
+629.2221||| Sports cars
+629.227||| Motorcycles
+629.224||| Trucks
+629.28||| Automobiles--Maintenance and repair
+629.45||| Space flight to the moon; Project Apollo (U.S.)
+631.587||| Irrigation
+632.5||| Weeds
+632.7||| Insect pests
+633.1||| Grain
+634.8||| Viticulture; Grapes
+635.9||| Flowers; Flower gardening; Landscape plants
+635.965||| House plants
+635.9337||| Roses
+636.2||| Cattle; Beef cattle
+636.3||| Sheep
+636.4||| Swine
+636.5||| Poultry; Chickens
+636.6||| Cage birds
+637.3||| Cheesemaking; Cheese
+641.56||| Cooking for the sick
+641.82||| Entrees (Cooking); Casserole cooking
+641.86||| Desserts
+641.4||| Canning and preserving
+641.87||| Cocktails; Beverages
+643.7||| Dwellings--Maintenance and repair; Dwellings--Remodeling
+646.7||| Hairdressing
+650.01513||| Business mathematics
+651||| Office management; Office practice; Secretaries
+651.53||| Filing systems
+652.3||| Typewriting
+653||| Shorthand
+657.3||| Financial statements
+657.42||| Cost accounting; Managerial accounting
+658.155||| Risk management
+658.1554||| Break-even analysis
+658.311||| Employees--Recruiting; Employee selection
+658.3124||| Employees--Training of
+658.32||| Payrolls; Compensation management
+658.45||| Communication in management; Meetings
+658.47||| Business intelligence
+658.575||| New products; Product management
+658.787||| Inventory control
+658.84||| Export marketing
+659.143||| Television advertising
+660.2832||| Chemical reactors
+661||| Chemicals
+666||| Glass manufacture
+668.4||| Plastics
+671||| Metal-work; Welding; Electric welding
+674||| Lumber trade
+676||| Papermaking
+681.1||| Clocks and watches
+683.4||| Gunsmithing
+684.1||| Furniture making
+686.2315||| Lithography
+688.72||| Toy making
+694||| Carpentry; House framing
+696.1||| Plumbing
+697||| Heating; Air conditioning
+704.9||| Symbolism in art
+709.011||| Art, Primitive; Art, Prehistoric
+709.04||-| Art, Modern--20th century
+709.05||-| Art, Modern--21st century
+724.6||| Modern movement (Architecture)
+727||| School buildings
+728.3||| Architecture, Domestic--Designs and plans
+728.8||| Castles
+733||| Sculpture, Ancient
+735.23||-| Sculpture, Modern--20th century
+737.4||| Coins; Numismatics
+739||| Metal sculpture; Art metal-work
+743.4||| Figure drawing
+604.2||| Mechanical drawing; Engineering drawing
+745.1||| Antiques
+745.54||| Paper work
+745.582||| Beadwork
+745.592||| Toys; Dolls
+745.72||| Decoration and ornament
+746.14||| Hand weaving
+746.22||| Lace and lace making
+746.44||| Needlework; Embroidery
+746.92||| Fashion design
+748||| Glassware
+749||| Furniture; Furniture design
+751.422||| Watercolor painting
+757||| Portraits; Portrait painting
+758.1||| Landscape painting
+760||| Prints
+769.973||| Prints, American
+778.92||| Portrait photography
+778.93||| Nature photography
+778.53||| Cinematography--Technique
+779||| Photography, Artistic
+780.7||| Music appreciation
+781.2||| Harmony; Counterpoint
+781.62||| Folk music
+781.642||| Country music
+781.649||| Rap (Music)
+781.648||| Electronica (Music)
+781.7||| Church music; Hymns; Contemporary Christian music
+782.421723||-| Christmas music; Carols; Carols, English
+783||| Singing
+784.19||| Musical instruments
+784.218||| Suites (Orchestra)
+786.5||| Organ (Musical instrument)
+786.9||| Drum
+787.2||| Violin
+790.1||| Hobbies; Outdoor games
+791.068||| Amusement parks
+791.433||-| Animated films
+792.022||| Amateur theater
+792.7||| Stand-up comedy
+793.32||| Modern dance
+793.2||| Parties
+793.735||| Riddles
+796.0922||| Women athletes
+796.077||| Coaching (Athletics)
+796.063||| Sports teams
+796.41||| Weight training; Bodybuilding
+796.44||| Gymnastics
+796.815||| Karate; Judo
+796.93||| Skis and skiing
+797.1||| Boats and boating; Sailing
+797.32||| Surfing
+798.2||| Horsemanship
+799.124||| Fly fishing
+808.51||| Speech
+808.838762||-| Science fiction
+808.8||| Literature--Collections
+808.81||| Poetry--Collections; Poetry
+808.82||| Drama--Collections; Drama
+809.7||| Satire--History and criticism; Parody
+909.04924||| Jews--History; Jewish diaspora
+909.82||-| History, Modern--21st century
+929.2||-| Families--Genealogy
+929.6||| Heraldry
+972.01||-| Indians of Mexico; Aztecs; Olmecs
+972.81||-| Mayas
+973.7115||-| Underground Railroad
+973.931||-| September 11 Terrorist Attacks, 2001

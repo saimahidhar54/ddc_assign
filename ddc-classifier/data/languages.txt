@@ -1,0 +1,36 @@
+# literature base | language | adjectives in LCSH | ISO/MARC codes.   Language number = 4 + rest of base.
+81|American English|American;Canadian|
+82|English|English;British;Irish;Scottish;Australian;New Zealand|eng;en
+83|German|German;Austrian;Swiss|ger;deu;de
+84|French|French|fre;fra;fr
+85|Italian|Italian|ita;it
+86|Spanish|Spanish;Mexican;Argentine;Chilean;Colombian;Cuban;Peruvian;Spanish American;Latin American|spa;es
+869|Portuguese|Portuguese;Brazilian|por;pt
+87|Latin|Latin|lat;la
+88|Greek|Greek;Ancient Greek|grc
+889|Modern Greek|Modern Greek;Greek, Modern|gre;ell;el
+83931|Dutch|Dutch|dut;nld;nl
+8397|Swedish|Swedish|swe;sv
+83981|Danish|Danish|dan;da
+83982|Norwegian|Norwegian|nor;no
+8912|Sanskrit|Sanskrit|san;sa
+89142|Panjabi|Panjabi;Punjabi|pan;pa
+89143|Hindi|Hindi|hin;hi
+891439|Urdu|Urdu|urd;ur
+89144|Bengali|Bengali|ben;bn
+89146|Marathi|Marathi|mar;mr
+89147|Gujarati|Gujarati|guj;gu
+89155|Persian|Persian|per;fas;fa
+8917|Russian|Russian|rus;ru
+89185|Polish|Polish|pol;pl
+89186|Czech|Czech|cze;ces;cs
+8924|Hebrew|Hebrew;Israeli|heb;he
+8927|Arabic|Arabic|ara;ar
+89435|Turkish|Turkish|tur;tr
+894811|Tamil|Tamil|tam;ta
+894812|Malayalam|Malayalam|mal;ml
+894814|Kannada|Kannada|kan;kn
+894827|Telugu|Telugu|tel;te
+8951|Chinese|Chinese|chi;zho;zh
+8956|Japanese|Japanese|jpn;ja
+8957|Korean|Korean|kor;ko

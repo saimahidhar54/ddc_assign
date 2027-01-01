@@ -1,0 +1,34 @@
+# Rules for "Place--Topic". + is where the Table 2 area goes. HISTORY = 9 + area + period.
+History|HISTORY
+Civilization|HISTORY
+Social life and customs|HISTORY
+Antiquities|HISTORY
+Kings and rulers|HISTORY
+Intellectual life|HISTORY
+Biography|HISTORY
+Description and travel|91+04
+Guidebooks|91+04
+Geography|91+
+Maps|912+
+Politics and government|3209+
+Foreign relations|327+
+Economic conditions|3309+
+Economic policy|3389+
+Social conditions|30609+
+Population|304609+
+Emigration and immigration|3048+
+Race relations|3058009+
+Ethnic relations|3058009+
+Commerce|38209+
+Relations|303482+
+Religion|2009+
+Church history|27+
+Statistics|31+
+Census|31+
+Languages|409+
+Environmental conditions|333709+
+Military policy|3550335+
+Defenses|355033+
+Armed Forces|35509+
+History, Military|35509+
+Genealogy|9293+
